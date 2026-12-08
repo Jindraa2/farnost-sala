@@ -1,0 +1,349 @@
+{
+  "source": "https://www.farnostsala.sk/porad_bohosluzeb",
+  "updated": "2026-12-08T19:47+01:00",
+  "days": [
+    {
+      "date": "2026-12-06",
+      "feast": "2. adventná nedeľa",
+      "solemn": true,
+      "events": [
+        {
+          "t": "08:00",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": "Za členov spolku svätého ruženca"
+        },
+        {
+          "t": "09:30",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": "† Emil a Sidónia Ďurfinoví a † Jozef a Vilma Meloví"
+        },
+        {
+          "t": "11:00",
+          "l": "H",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": "Hálából a megélt 80 évért és a család élő és elhunyt tagjaiért"
+        },
+        {
+          "t": "15:00",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "ine",
+          "txt": "Večeradlo"
+        },
+        {
+          "t": "18:00",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": "† Štefan Bora (10. výr.) a rodičia z oboch strán"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "feast": "Spomienka sv. Ambróza, biskupa a učiteľa Cirkvi",
+      "solemn": false,
+      "events": [
+        {
+          "t": "06:15",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": "Poďakovanie Panny Márie za pomoc"
+        },
+        {
+          "t": "18:00",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": "† Rozália Blahová"
+        },
+        {
+          "t": "14:30",
+          "l": "SK",
+          "p": "Kancelária",
+          "type": "ine",
+          "txt": "Úradné hodiny"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "feast": "Slávnosť nepoškvrnené počatie preblahoslavenej Panny Márie",
+      "solemn": true,
+      "events": [
+        {
+          "t": "06:15",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": "† rodičia a starí rodičia z oboch strán"
+        },
+        {
+          "t": "16:30",
+          "l": "H",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": "† szülőkért valamint a család többi elhunyt tagjáért és a jó Isten áldásáért"
+        },
+        {
+          "t": "18:00",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": "za Božiu pomoc v chorobe pre Katarínu a Ilonku"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "feast": "Ľubovolná spomienka streda po 2. adventnej nedeli",
+      "solemn": false,
+      "events": [
+        {
+          "t": "06:15",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": ""
+        },
+        {
+          "t": "18:00",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": "za zdravie a Božiu pomoc, ochranu Panny Márie pre Moniku, deti a vnúčatá"
+        },
+        {
+          "t": "18:45",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "ine",
+          "txt": "stretnutie rodičov prvoprijímajúcich detí"
+        },
+        {
+          "t": "14:30",
+          "l": "SK",
+          "p": "Kancelária",
+          "type": "ine",
+          "txt": "Úradné hodiny"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "feast": "Preblahoslavenej Panny Márie Loretánskej",
+      "solemn": false,
+      "events": [
+        {
+          "t": "06:15",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": ""
+        },
+        {
+          "t": "18:00",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": "za zdravie a Božie požehnanie pre Alžbetu a Václava"
+        },
+        {
+          "t": "16:30",
+          "l": "SK",
+          "p": "Konferenčná miestnosť",
+          "type": "ine",
+          "txt": "Krstná náuka"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "feast": "Sv. Damaza I., pápeža",
+      "solemn": false,
+      "events": [
+        {
+          "t": "06:15",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": ""
+        },
+        {
+          "t": "16:45",
+          "l": "H",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": "†Jóba Alajos , neje Erzsébet és a család többi † tagjaiért"
+        },
+        {
+          "t": "18:00",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": "† Vojtech Rucz"
+        },
+        {
+          "t": "18:45",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "ine",
+          "txt": "pre mládež Katechéza pre birmovancov"
+        },
+        {
+          "t": "09:00",
+          "l": "SK",
+          "p": "Kancelária",
+          "type": "ine",
+          "txt": "Úradné hodiny"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "feast": "Preblahoslavenej Panny Márie Guadalupskej",
+      "solemn": false,
+      "events": [
+        {
+          "t": "06:15",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": "Birmovanecká rorátna † Alexander Kelemen, manželka Mária a rodičia"
+        },
+        {
+          "t": "18:00",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": "† Juraj Kubla a syn Juraj"
+        },
+        {
+          "t": "14:00",
+          "l": "SK",
+          "p": "Pastoračné centrum",
+          "type": "ine",
+          "txt": "Stretnutie seniorov"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "feast": "3. adventná nedeľa (Nedeľa Gaudete)",
+      "solemn": true,
+      "events": [
+        {
+          "t": "08:00",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": "† Zitka Tóthová (2.výr.)"
+        },
+        {
+          "t": "09:30",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": "† rodina Hradilová a Sokolová"
+        },
+        {
+          "t": "11:00",
+          "l": "H",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": "† szülőkért Csulák Szilveszter és Veronika, Celeng József és Ilona valamint az élő családtagokért"
+        },
+        {
+          "t": "18:00",
+          "l": "SK",
+          "p": "Farský kostol sv. Margity Antiochijskej",
+          "type": "omsa",
+          "txt": "† Ferdinand Galbavý, manželka Mária a rodičia"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "group": "tyzden",
+      "highlight": "jesenná zbierka na charitu",
+      "text": "Minulotýždňová jesenná zbierka na charitu bola v sume 750,85 €. Za vaše milodary úprimné Pán Boh zaplať!"
+    },
+    {
+      "group": "tyzden",
+      "highlight": "„Ticho, ktoré zreje“",
+      "text": "Pozývame Vás na podujatie s názvom „Ticho, ktoré zreje“, ktoré sa uskutoční v piatok 11. decembra 2026 o 17:00 v priestoroch Renesančného kaštieľa v Šali. S prednáškami vystúpia Judita Szekeresová Kovácsová a Marek Cepko, ktorý nám pomáha pri konzultáciach s opravou organa. Ide o cyklus Večery v archíve. Príďte prežiť podvečer v pokojnej atmosfére, zastaviť sa v predvianočnom čase a nechať sa osloviť témou, ktorá pripomína hodnotu ticha, dozrievania a vnútorného pokoja."
+    },
+    {
+      "group": "tyzden",
+      "highlight": "Rodinný ples",
+      "text": "Pozývame každého, osobitne rodiny s deťmi a mladými, na Rodinný ples, ktorý bude v sobotu 30. januára 2027 od 16:00 v Kultúrnom dome. Cena lístka je 15€ a deti do 12 rokov, 12€. Lístky je možné kúpiť cez elekronický formulár cez QR kód alebo osobne u Blanky Bujdákovej do 29. decembra. Viac informácií nájdete vo formulári alebo na plagáte. Príďte zažiť večer plný tanca, radosti a spoločenstva."
+    },
+    {
+      "group": "tyzden",
+      "highlight": "Vianočné stretnutie členov, jubilantov a dobrovoľníkov spoločenstva",
+      "text": "KJS - Šaľa srdečne pozýva na Vianočné stretnutie členov, jubilantov a dobrovoľníkov spoločenstva dňa 9.12.2026 v stredu o 15:00 ktoré sa uskutoční v hoteli Centrál."
+    },
+    {
+      "group": "tyzden",
+      "highlight": "Stretnutie farských rád",
+      "text": "Stretnutie farských rád – V pondelok 7. decembra po večernej sv. omši pozývame všetkých členov farských rád na spoločné stretnutie na fare. Témou bude bilancia života farnosti za rok 2026, vykurovanie kostola a plánovanie pastoračných a ekonomických priorít na rok 2027."
+    },
+    {
+      "group": "tyzden",
+      "highlight": "Prikázaná Slávnosť Nepoškvrneného počatia Panny Márie",
+      "text": "Prikázaná Slávnosť Nepoškvrneného počatia Panny Márie – V utorok 8. decembra o 18.00 hod. bude svätú omšu a následnú krátku eucharistickú adoráciu hudobne sprevádzať svetoznáma huslistka Melinda Dumitrescu. Srdečne vás pozývame na spoločný večer modlitby a hudby."
+    },
+    {
+      "group": "tyzden",
+      "highlight": "zmenu slávení svätých omší v tomto týždni",
+      "text": "Dávame do pozornosti zmenu slávení svätých omší v tomto týždni. Keďže máme adventné obdobie, sväté omše od pondelka do soboty budú aj ráno o 6:15 (rorátné), v sobotu ráno pozývame zvlášť birmovancov. V utorok, kedy máme prikázaný sviatok, svätá omša v maďarskom jazyku bude o 16:30 hod. V stredu svätá omša v maďarskom jazyku nebude."
+    },
+    {
+      "group": "tyzden",
+      "highlight": "Večeradlo",
+      "text": "Dnes o 15:00 hod. bude v kostole Večeradlo."
+    },
+    {
+      "group": "tyzden",
+      "highlight": "predvianočné stretnutie pri koláčiku",
+      "text": "Srdečne pozývame všetkých seniorov na predvianočné stretnutie pri koláčiku, v sobotu 12. decembra 2026 o 14:00 hod. v pastoračnom centre. Všetci ste vítaní. Tešíme sa na vás.Ak niekto potrebuje odvoz, telefónne kontakty budú uverejnené na nástenke."
+    },
+    {
+      "group": "tyzden",
+      "highlight": "zimné kántrové dni",
+      "text": "V stredu, piatok a sobotu sú zimné kántrové dni. Záväzný je aspoň jeden z nich. Obsahom zimných kántrových dní je Príchod Kristovho kráľovstva do rodín; duchovná obnova rodín; pokoj a spravodlivosť vo svete. Svätú omšu na zimný kántrový deň s formulárom Za rodinu budeme sláviť v piatok večer o 18:00 hod."
+    },
+    {
+      "group": "tyzden",
+      "highlight": "stretnutie prvoprijímajúcich detí a ich rodičov",
+      "text": "V stredu na večernej svätej omši bude stretnutie prvoprijímajúcich detí a ich rodičov."
+    },
+    {
+      "group": "tyzden",
+      "highlight": "svätá omša za účasti birmovancov",
+      "text": "V piatok bude večerná svätá omša za účasti birmovancov."
+    },
+    {
+      "group": "pravidelne",
+      "highlight": "mysly svätých omší zapisujeme vždy v prvú stredu mesiaca a len na nasledujúci mesiac",
+      "text": "Úmysly svätých omší zapisujeme vždy v prvú stredu mesiaca a len na nasledujúci mesiac - a to v kancelárii farského úradu od 14:00 - 16:30 hod. Táto streda je vyhradená iba na zapisovanie úmyslov, prosíme vás teda, aby ste využili túto príležitosť pre nahlásenie svojich úmyslov (všetkými dostupnými prostriedkami - mail, telefón, rezervačný systém, osobne v kancelárii FÚ). Úradné záležitosti (krstné listy, nahlásenia krstov, sobášov či licencie ku krstom/sobášom) vystavujeme počas ostatných úradných hodín. Ďakujeme."
+    },
+    {
+      "group": "pravidelne",
+      "highlight": "položená krabička",
+      "text": "Na stolíku s novinami je položená krabička, do ktorej môžete vhadzovať na papieriku napísané osobné úmysly, za ktoré chcete poprosiť o modlitbu. V mesiaci december sa modlíme za: 1. ⁠Za požehnaný Advent, aby sme sa v tichosti a modlitbe dobre pripravili na príchod Spasiteľa; 2. Za tých, ktorí dávno nepristúpili k sviatosti zmierenia, aby mali silu prísť a za dary Ducha Svätého pre spovedníkov; 3. Za chorých, opustených a osamelých, aby aj oni prežili sviatky v pokoji a radosti."
+    },
+    {
+      "group": "pravidelne",
+      "highlight": "modlitbové stretnutia",
+      "text": "KJS (Katolícka jednota Slovenska) pob. Šaľa vás pozýva na modlitbové stretnutia, ktoré sa uskutočnia každý pondelok od 15-tej hodiny v pastoračnej miestnosti. Tešíme sa na stretnutie s vami!"
+    }
+  ]
+}
