@@ -1,0 +1,69 @@
+# Aktualizuje farský program z farnostsala.sk a zverejní stránku na GitHub Pages.
+#
+# Spúšťa sa:
+#  - automaticky niekoľkokrát denne (časy sú v UTC: 4:00, 10:00, 16:00, 20:00
+#    = v zime 5:00, 11:00, 17:00, 21:00 slovenského času),
+#  - pri každej zmene stránky (push do vetvy main),
+#  - ručne: záložka Actions → „Aktualizácia a nasadenie stránky“ → Run workflow.
+
+name: Aktualizácia a nasadenie stránky
+
+on:
+  schedule:
+    - cron: "0 4,10,16,20 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write   # uloženie nového data/program.json do repozitára
+  pages: write      # nasadenie na GitHub Pages
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Stiahnuť aktuálne farské oznamy
+        # Ak je farnostsala.sk dočasne nedostupná, stránka sa nasadí s poslednými údajmi.
+        continue-on-error: true
+        run: python scripts/update_program.py
+
+      - name: Uložiť zmenený program do repozitára
+        run: |
+          if ! git diff --quiet -- data/program.json || [ -n "$(git ls-files --others -- data/program.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/program.json
+            git commit -m "Aktualizácia farského programu"
+            git push
+          else
+            echo "Program sa nezmenil."
+          fi
+
+      - name: Pripraviť súbory stránky
+        run: |
+          mkdir _site
+          cp -r index.html css js data _site/
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
